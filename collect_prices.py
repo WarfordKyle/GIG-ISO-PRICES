@@ -59,12 +59,16 @@ def ercot():
     ok("ERCOT", f"{last[0]} {hhmm[:2]}:{hhmm[2:]} CT (interval ending)", prices, "includes reliability adders")
 
 def pjm():
+    # PJM Data Miner 2 terms: internal business use only; redistribution needs a PJM license.
+    # This repo and prices.json are PUBLIC, so PJM prices are never written here.
+    # The call only checks that the key works; GIG staff read PJM prices on the portal server.
     key = os.environ["PJM_KEY"]
-    r = requests.get("https://api.pjm.com/api/v1/rt_unverified_fivemin_lmps",
-        params={"rowCount": 12, "sort": "datetime_beginning_ept", "order": "Desc", "pnode_id": "1", "fields": "datetime_beginning_ept,pnode_name,total_lmp_rt", "format": "json"},
+    r = requests.get("https://api.pjm.com/api/v1/da_hrl_lmps",
+        params={"rowCount": 1, "zone": "COMED", "fields": "datetime_beginning_ept", "format": "json"},
         headers={**UA, "Ocp-Apim-Subscription-Key": key}, timeout=T); r.raise_for_status()
-    it = r.json()["items"][0]
-    ok("PJM", it["datetime_beginning_ept"] + " ET", {it["pnode_name"]: float(it["total_lmp_rt"])}, "pnode_id 1 is a placeholder; set the PJM hub/RTO node IDs you want")
+    r.json()["items"][0]
+    out["isos"]["PJM"] = {"status": "connected", "note": "PJM prices are staff-only (PJM terms: internal use); not published in this public file"}
+
 
 def isone():
     # Public ISO-NE five-minute real-time LMP CSV. Needs a browser-style session cookie from a reports page first; no account.
