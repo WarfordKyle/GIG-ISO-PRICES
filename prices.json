@@ -1,50 +1,50 @@
 {
- "generated_utc": "2026-12-20T20:36:49Z",
+ "generated_utc": "2026-12-20T23:51:13Z",
  "units": "$/MWh",
  "isos": {
   "NYISO": {
    "status": "ok",
-   "as_of": "12/20/2026 15:35:00 ET",
+   "as_of": "12/20/2026 18:50:00 ET",
    "prices": {
-    "H Q": 27.55,
-    "NPX": 30.53,
-    "O H": 25.07,
-    "PJM": 27.52,
-    "WEST": 25.69,
-    "GENESE": 26.47,
-    "CENTRL": 27.5,
-    "NORTH": 27.89,
-    "MHK VL": 28.83,
-    "CAPITL": 29.47,
-    "HUD VL": 29.97,
-    "MILLWD": 30.14,
-    "DUNWOD": 30.22,
-    "N.Y.C.": 30.39,
-    "LONGIL": 30.81
+    "H Q": 29.08,
+    "NPX": 31.29,
+    "O H": 26.33,
+    "PJM": 29.49,
+    "WEST": 27.13,
+    "GENESE": 28.01,
+    "CENTRL": 29.34,
+    "NORTH": 29.28,
+    "MHK VL": 30.76,
+    "CAPITL": 31.32,
+    "HUD VL": 32.17,
+    "MILLWD": 32.35,
+    "DUNWOD": 32.44,
+    "N.Y.C.": 32.64,
+    "LONGIL": 33.03
    },
    "note": ""
   },
   "CAISO": {
    "status": "ok",
-   "as_of": "2026-12-20T20:40:00-00:00 UTC",
+   "as_of": "2026-12-20T23:55:00-00:00 UTC",
    "prices": {
-    "TH_SP15": 4.92792,
-    "TH_NP15": 24.87176,
-    "TH_ZP26": 2.38572
+    "TH_SP15": 35.86745,
+    "TH_NP15": 44.61731,
+    "TH_ZP26": 39.05883
    },
    "note": ""
   },
   "ERCOT": {
    "status": "ok",
-   "as_of": "12/20/2026 14:30 CT (interval ending)",
+   "as_of": "12/20/2026 17:45 CT (interval ending)",
    "prices": {
-    "HB_BUSAVG": 23.92,
-    "HB_HOUSTON": 24.04,
-    "HB_HUBAVG": 23.95,
-    "HB_NORTH": 23.89,
-    "HB_PAN": 24.03,
-    "HB_SOUTH": 23.85,
-    "HB_WEST": 24.03
+    "HB_BUSAVG": 32.24,
+    "HB_HOUSTON": 32.28,
+    "HB_HUBAVG": 32.76,
+    "HB_NORTH": 31.51,
+    "HB_PAN": 30.82,
+    "HB_SOUTH": 32.74,
+    "HB_WEST": 34.49
    },
    "note": "includes reliability adders"
   },
@@ -54,41 +54,41 @@
   },
   "ISO-NE": {
    "status": "ok",
-   "as_of": "2026-12-20 15:30:00 ET",
+   "as_of": "2026-12-20 18:45:00 ET",
    "prices": {
-    "INTERNAL_HUB": 32.19,
-    "MAINE": 32.19,
-    "NEW_HAMPSHIRE": 32.19,
-    "VERMONT": 32.19,
-    "CONNECTICUT": 32.19,
-    "RHODE_ISLAND": 32.19,
-    "SEMASS": 32.19,
-    "WCMASS": 32.19,
-    "NEMASSBOST": 32.19
+    "INTERNAL_HUB": 42.09,
+    "MAINE": 42.09,
+    "NEW_HAMPSHIRE": 42.09,
+    "VERMONT": 42.09,
+    "CONNECTICUT": 42.09,
+    "RHODE_ISLAND": 42.09,
+    "SEMASS": 42.09,
+    "WCMASS": 42.09,
+    "NEMASSBOST": 42.09
    },
    "note": "5-minute real-time LMP: Internal Hub and load zones"
   },
   "MISO": {
    "status": "ok",
-   "as_of": "20-Dec-2026 - Interval 15:30 EST",
+   "as_of": "20-Dec-2026 - Interval 18:50 EST",
    "prices": {
-    "ILLINOIS.HUB": 8.19,
-    "INDIANA.HUB": 23.93,
-    "LOUISIANA.HUB": 17.51,
-    "MICHIGAN.HUB": 21.09,
-    "MINN.HUB": 13.74,
-    "MS.HUB": 16.66,
-    "TEXAS.HUB": 17.09,
-    "ARKANSAS.HUB": 16.21
+    "ARKANSAS.HUB": 27.47,
+    "ILLINOIS.HUB": 27.72,
+    "INDIANA.HUB": 28.98,
+    "LOUISIANA.HUB": 28.84,
+    "MICHIGAN.HUB": 29.04,
+    "MINN.HUB": 28.01,
+    "MS.HUB": 28.09,
+    "TEXAS.HUB": 28.01
    },
    "note": "5-minute real-time LMP at MISO hubs; time is MISO market time (EST)"
   },
   "SPP": {
    "status": "ok",
-   "as_of": "12/20/2026 20:35:00 UTC (interval ending)",
+   "as_of": "12/20/2026 23:50:00 UTC (interval ending)",
    "prices": {
-    "SPPNORTH_HUB": 21.7857,
-    "SPPSOUTH_HUB": 22.5665
+    "SPPNORTH_HUB": 26.0605,
+    "SPPSOUTH_HUB": 23.0449
    },
    "note": "5-minute real-time LMP by settlement location"
   }
